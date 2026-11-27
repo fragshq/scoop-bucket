@@ -1,19 +1,19 @@
 {
-    "version": "v1.0.0-rc10",
+    "version": "cli/v1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0-rc10/frags_v1.0.0-rc10_windows_amd64.zip",
+            "url": "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0/frags_v1.0.0_windows_amd64.zip",
             "bin": [
                 "frags.exe"
             ],
-            "hash": "9bd37836d3cef3c3be9cd7ab6dfff62388b8f0c893caca21c7776e7bc3872aff"
+            "hash": "6b2b37f597e1d04cdba648f99fc785f653a49da748843b1c438adcb36304e19f"
         },
         "arm64": {
-            "url": "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0-rc10/frags_v1.0.0-rc10_windows_arm64.zip",
+            "url": "https://github.com/fragshq/frags/releases/download/cli%2Fv1.0.0/frags_v1.0.0_windows_arm64.zip",
             "bin": [
                 "frags.exe"
             ],
-            "hash": "071cc95e1101f7d1d2c208483685c7016f2c40e228a3c42aaa54ea9e995bff2d"
+            "hash": "4391060c1ee019872cc7074e6ed2b9736d513b4ebccf4cf7792e00051c4a1d74"
         }
     },
     "homepage": "https://github.com/fragshq/frags",
