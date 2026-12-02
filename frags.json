@@ -1,5 +1,5 @@
 {
-    "version": "cli/v1.1.0",
+    "version": "v1.1.0",
     "architecture": {
         "64bit": {
             "url": "https://github.com/fragshq/frags/releases/download/cli%2Fv1.1.0/frags_v1.1.0_windows_amd64.zip",
